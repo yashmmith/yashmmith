@@ -53,4 +53,4 @@ Web2 + Web3 usecases (indexing, sweeping)
 }
 
 
-
+I Have hands on experience in AI/ML, DSA and generative ai.
